@@ -30,3 +30,14 @@ loan-eligibility-service/
 ## ▶️ Run the Service
 ```bash
 mvn spring-boot:run
+
+📘 API Example
+
+POST /eligibility/check
+{
+  "salary": 12000,
+  "liabilities": 2000,
+  "age": 32,
+  "existingLoans": 1
+}
+
