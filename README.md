@@ -1,2 +1,32 @@
-# loan-eligibility-service
-loan-eligibility-service
+
+---
+
+# ✅ **4. Loan Eligibility Service – README Template**
+
+```markdown
+# Loan Eligibility Service (Spring Boot)
+A demo Java microservice showcasing how to compute loan eligibility using rules-based scoring logic.
+
+---
+
+## 🚀 Features
+- Eligibility rules: income, liabilities, age, employment  
+- Weighted scoring engine  
+- REST API endpoint `/eligibility/check`  
+- Micrometer Prometheus metrics  
+- Unit tests  
+
+---
+
+## 📁 Folder Structure
+loan-eligibility-service/
+├── src/main/java/com/demo/eligibility/
+├── src/test/java/com/demo/eligibility/
+└── pom.xml
+
+
+---
+
+## ▶️ Run the Service
+```bash
+mvn spring-boot:run
